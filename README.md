@@ -23,8 +23,8 @@ Evaluation on the validation set:
 ## Installation Instructions
 1. Clone the repository:
     ```bash
-    git clone https://github.com/yourusername/small-animal-classifier.git
-    cd small-animal-classifier
+    git clone https://github.com/mostafaelesely/Animal_classifier.git
+    cd Animal_classifier
     ```
 2. Install the required dependencies:
     ```bash
